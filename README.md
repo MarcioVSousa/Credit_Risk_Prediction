@@ -1,4 +1,4 @@
-# 💳 Credit Risk Prediction — Machine Learning + Flask App
+# 💳 Credit Risk Prediction — Scikit-Learn + Flask
 
 ## 📌 Sobre o Projeto
 
@@ -190,5 +190,9 @@ O modelo final foi um **Random Forest Classifier**, otimizado com **GridSearchCV
 ## ✍️ Autor
 
 **Márcio Vinícius Moura de Sousa**
+
+
 📧 [marcio.sousamvm@gmail.com](mailto:marcio.sousamvm@gmail.com)
+
+
 💼 [LinkedIn](https://www.linkedin.com/in/marcio-sousa-8285b5230/)
